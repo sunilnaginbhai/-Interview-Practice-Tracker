@@ -1,17 +1,20 @@
-# React + Vite
+# Interview Practice Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Track interview questions by difficulty, category and progress. The dashboard includes daily goals, a weekly heatmap and a breakdown by topic.
 
-Currently, two official plugins are available:
+## Try it
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Use the [sample questions](./sample-questions.json) or add a question of your own. Move it from Pending to In Progress, mark it Completed and check the dashboard after reloading.
 
-## React Compiler
+The [questions hook](./src/hooks/useQuestions.js) stores the list in browser local storage under `ipt:questions:v1`. Clearing site data can erase progress. See the [import and export helpers](./src/utils/exportImport.js) for the backup format.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+[Project website](https://interview-practice-tracker-ebon.vercel.app)
 
-## Expanding the Oxlint configuration
+## Run locally
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```sh
+npm ci
+npm run dev
+```
 
+Run `npm run lint` and `npm run build` before publishing. Use `npm run preview` to inspect the production build locally.
